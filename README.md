@@ -6,7 +6,7 @@
 
 **LIFEHUB** is a portable, suitcase-style mobile telemedicine station engineered to integrate multiple medical diagnostic peripherals into a unified hardware and software platform, enabling mobile health checkups, hospital connectivity, and digital patient health records.
 
-> **Note:** Detailed schematics, Altium Designer source files, and system software are kept private for intellectual property protection. This public repository presents the high-level product overview and 2D/3D PCB hardware previews.
+> **Intellectual Property & Access Notice:** Detailed schematics, Altium Designer source files, and system software source code are proprietary and kept private. To request access to the schematics or source code for licensing, evaluation, or collaboration, please contact **Le Thanh Nam** at **thanhnam25.work@gmail.com**.
 
 ---
 
